@@ -1,7 +1,7 @@
 # Tilak Jain
-Third-year · Information Technology · Mumbai · [amshq.in](https://amshq.in) · team@amshq.in
+Third-year · Information Technology · Mumbai · [Biography and projects](https://www.amshq.in/team/tilak-jain) · team@amshq.in
 
-Founder of **AMS** — a math-first contest circuit for quant talent. Building the infrastructure for finding talent in quantitative finance.
+Founder of **[AMS (Algorithms & Mathematics Society)](https://www.amshq.in/)**, organizing competitions in quantitative reasoning and systems engineering. My project work includes C++, Rust desktop applications, and Python research tools.
 
 ---
 
@@ -13,19 +13,18 @@ Founder of **AMS** — a math-first contest circuit for quant talent. Building t
 | **AIR 137** | IICPC QuantFest 2025 · 1000+ participants |
 | **1896** | LeetCode Knight · top 4% |
 | **2500+** | AMS Round 1 registrants across 20+ institutions |
-| **8M+** | orders/sec on the order book engine · sub-250ns p99 |
 
 ---
 
 ## Projects
 
-**Order Book Matching Engine** · C++23
-Price-time priority · 8M+ orders/sec · sub-250ns p99 · O(1) cancel via dual iterator index · asymmetric bid/ask with opposing comparators · benchmarked across 500K mixed ops at -O3
+**[Order Book Matching Engine](https://github.com/Tilak2006/Order-Book)** · C++20
+Single-threaded price-time matching with a preallocated order pool, intrusive FIFO queues, and an open-addressing ID index. Includes scenario tests and randomized comparisons against a simpler reference book. The repository documents benchmark conditions and a correction to earlier measurements.
 
 **Monte Carlo Options Pricer** · C++
 Pricer and testing harness built on a from-scratch numerics library (matlib), following John Armstrong's financial mathematics text
 
-**Kernel-Level Network & Process Isolator** · Go · C · eBPF
+**[Kernel-Level Network & Process Isolator](https://github.com/Tilak2006/iicpc-proctor-lockdown)** · Go · C · eBPF
 LSM hook for process interception · TC classifiers for egress filtering · lock-free BPF hash map lookups · concurrent DNS proxy · IPv4/IPv6 · Dockerized control + data plane
 
 ---
@@ -47,4 +46,4 @@ LSM hook for process interception · TC classifiers for egress filtering · lock
 
 ---
 
-[LinkedIn](https://linkedin.com/in/tilak-jain-521913328) · [Codeforces](https://codeforces.com/profile/tee_01) · [GitHub](https://github.com/Tilak2006) · [AMS](https://amsociety.in)
+[LinkedIn](https://www.linkedin.com/in/tilak-jain/) · [Codeforces](https://codeforces.com/profile/tee_01) · [GitHub](https://github.com/Tilak2006) · [AMS](https://www.amshq.in/) · [About Tilak Jain](https://www.amshq.in/team/tilak-jain)
