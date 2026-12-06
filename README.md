@@ -1,49 +1,15 @@
 # Tilak Jain
-Third-year · Information Technology · Mumbai · [Biography and projects](https://www.amshq.in/team/tilak-jain) · team@amshq.in
 
-Founder of **[AMS (Algorithms & Mathematics Society)](https://www.amshq.in/)**, organizing competitions in quantitative reasoning and systems engineering. My project work includes C++, Rust desktop applications, and Python research tools.
+I work on C++ and systems software, with an interest in performance, correctness, and quantitative programming. I'm studying Information Technology at Thadomal Shahani Engineering College, University of Mumbai (2024–2028).
 
----
+I founded [AMS (Algorithms & Mathematics Society)](https://www.amshq.in/), where we run competitions in quantitative reasoning and systems engineering.
 
-## Numbers
+## Selected work
 
-| | |
-|---|---|
-| **1722** | Codeforces Expert |
-| **AIR 137** | IICPC QuantFest 2025 · 1000+ participants |
-| **1896** | LeetCode Knight · top 4% |
-| **2500+** | AMS Round 1 registrants across 20+ institutions |
+- **[Order-book matching engine](https://github.com/Tilak2006/Order-Book)** · C++20 price-time matching with pooled order storage and randomized differential tests against a reference implementation.
+- **[Access by AMS](https://www.amsaccess.com/)** · My work on the Rust/Tauri native layer includes Linux and macOS network controls, event recording, and recovery after interruptions.
+- **Market-data recording and replay** · Python/asyncio and SQLite tooling for capturing market data, reproducing paper-strategy decisions, and investigating data-timing issues.
 
----
+**Languages:** C++, Rust, Python, Go, C, TypeScript, SQL.
 
-## Projects
-
-**[Order Book Matching Engine](https://github.com/Tilak2006/Order-Book)** · C++20
-Single-threaded price-time matching with a preallocated order pool, intrusive FIFO queues, and an open-addressing ID index. Includes scenario tests and randomized comparisons against a simpler reference book. The repository documents benchmark conditions and a correction to earlier measurements.
-
-**Monte Carlo Options Pricer** · C++
-Pricer and testing harness built on a from-scratch numerics library (matlib), following John Armstrong's financial mathematics text
-
-**[Kernel-Level Network & Process Isolator](https://github.com/Tilak2006/iicpc-proctor-lockdown)** · Go · C · eBPF
-LSM hook for process interception · TC classifiers for egress filtering · lock-free BPF hash map lookups · concurrent DNS proxy · IPv4/IPv6 · Dockerized control + data plane
-
----
-
-## Achievements
-
-- IMC Prosperity 4
-- IICPC QuantFest 2025 — AIR 137 / 1000+ · probability and quant modelling
-- LeetCode Knight — 1896 rating, top 4% · Global Rank 531, Weekly Contest 460
-- Inter-Collegiate AI/ML Hackathon — Top 5 / 150 teams · RAG-based legal aid system, POSH compliance
-
----
-
-## Stack
-
-`C++17/20/23` `Go` `Python` `C` `eBPF/XDP` `Linux kernel` `lock-free data structures`
-`low-latency systems` `gRPC` `Docker` `PostgreSQL`
-`stochastic processes` `market microstructure` `options pricing` `Bayesian inference` `Monte Carlo` `Black-Scholes`
-
----
-
-[LinkedIn](https://www.linkedin.com/in/tilak-jain/) · [Codeforces](https://codeforces.com/profile/tee_01) · [GitHub](https://github.com/Tilak2006) · [AMS](https://www.amshq.in/) · [About Tilak Jain](https://www.amshq.in/team/tilak-jain)
+[About & projects](https://www.amshq.in/team/tilak-jain) · [LinkedIn](https://www.linkedin.com/in/tilak-jain/) · [Codeforces](https://codeforces.com/profile/tee_01)
